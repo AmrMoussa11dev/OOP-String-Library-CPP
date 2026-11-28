@@ -37,31 +37,12 @@ A lightweight, header-only, and comprehensive C++ String Manipulation Library bu
 
 ---
 
-## 🚀 Usage Example
+## 🛠️ How to Use
+1. Download ClsString.h and include it in your C++ project directory.
+2. Add #include "ClsString.h" to your source file (main.cpp).
+3. Compile and run using Visual Studio (MSVC) or any modern C++ compiler. *(Note: __declspec(property) is MSVC-specific; use GetValue()/SetValue() if compiling on GCC/Clang).*
 
-`cpp
-#include <iostream>
-#include <vector>
-#include "ClsString.h"
+---
 
-using namespace std;
-
-int main() {
-    // 1. Using Object-Oriented (Instance) Methods & Property
-    clsString MyString("  hello world from c++ oop!  ");
-
-    MyString.Trim();
-    MyString.UpperFirstLetterOfEachWord();
-    cout << "Formatted: " << MyString.Value << endl; // Output: Hello World From C++ Oop!
-    cout << "Words Count: " << MyString.CountWords() << endl; // Output: 5
-    cout << "Vowels Count: " << MyString.CountVowels() << endl; // Output: 6
-
-    // 2. Using Static Methods Directly (No Object Required)
-    string text = "C++ is fast and powerful";
-    vector<string> vWords = clsString::Split(text, " ");
-    
-    cout << "Joined with '-': " << clsString::JoinString(vWords, "-") << endl;
-    cout << "Reversed Words: " << clsString::ReverseWordsInString(text) << endl;
-
-    return 0;
-}
+## 📄 License
+This project is open-source and licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
